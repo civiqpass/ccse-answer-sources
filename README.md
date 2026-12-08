@@ -33,6 +33,8 @@ The question and answer texts themselves are **not** in this dataset: they belon
 
 Practice the CCSE free (Spanish, English, French or Arabic explanations): https://civiqpass.com
 
+Take a free 25-question CCSE mock exam, no account: https://civiqpass.com/es/simulacro-ccse-gratis?utm_source=github&utm_medium=referral&utm_campaign=hero_links_202612&utm_content=gh_ccse_sources
+
 ## Licence and citation
 
 The explanations and the source mapping are CC BY 4.0: name CiviqPass and link https://civiqpass.com. Law texts in `source_text` are public (art. 13 LPI); short sentences from other official pages are quoted with their source URL on the same row.
